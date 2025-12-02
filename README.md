@@ -49,7 +49,7 @@ Development/
 │   └── ... frontend code files
 │
 │── Setup Instructions.md   <-- contains detailed setup steps
-│── README.md               <-- (THIS FILE)
+│── README.md               <-- overall project description
 ```
 
 ---
